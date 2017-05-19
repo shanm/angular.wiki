@@ -1,6 +1,6 @@
-. . . . . 1. Configure project - Sets configuration values for your user name, email
-. . . . .                        git config --global user.name "shanm"
-. . . . .                        git config --global user.email "shanmugaraj.kumar@gmail.com"
+1. Configure project - Sets configuration values for your user name, email
+  git config --global user.name "shanm"
+  git config --global user.email "shanmugaraj.kumar@gmail.com"
 
 
 
